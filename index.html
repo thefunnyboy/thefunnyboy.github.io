@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>生日快乐!</title>
+    <style>
+        /* 让 body 占满整个屏幕，并作为弹性容器来居中内容 */
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center; /* 水平居中 */
+            align-items: center;     /* 垂直居中 */
+            background-color: #f0f0f0; /* 给背景一个淡灰色，让图片更突出 */
+        }
+
+        /* 控制图片大小，使其在各种屏幕上都能良好显示 */
+        #birthday-image {
+            width: 100%; /* 图片最大宽度不超过屏幕的90% */
+            height: 100%;   /* 保持图片的宽高比 */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* 增加一个轻微的阴影效果 */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 使用 div 包裹内容是个好习惯 -->
+    <div>
+        <!-- 图片 -->
+        <img id="birthday-image" src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEEUW9pBicKEFN33ovOanK90fTUFYqHkwACfysAAskmMFS9YplGKIdD0DYE.png" alt="生日快乐">
+
+        <!-- 音频 -->
+        <!-- 注意：现代浏览器为了用户体验，通常会阻止音频自动播放。
+             除非用户之前有过交互，或者设置了 muted 属性。
+             提供一个控件 (controls) 是最好的做法，让用户自己决定是否播放。 -->
+        <audio autoplay loop src="https://jihulab.com/lanyufff0203/birthday/-/raw/e68c82d57efcc6e39c6c17976b97bef2da3d5fa3/obj_wo3DlMOGwrbDjj7DisKw_13289371996_9c49_1cfc_f512_7957f8edc2b9fe33972ca2cc977e8a15.mp3">
+            您的浏览器不支持音频播放。
+        </audio>
+    </div>
+
+</body>
+</html>
